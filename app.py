@@ -1,3 +1,2 @@
-from utils.pricing import calculate_total
-
-print(calculate_total(100,25,10))
+from utils.formatting import format_currency
+print(format_currency(1234.5, "NOK"))
